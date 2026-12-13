@@ -51,8 +51,7 @@ export const PAGES = {
   },
   work: {
     title: 'Work',
-    description:
-      'Research, education, fieldwork, and experience.',
+    description: 'Research, education, fieldwork, and experience.',
   },
   publications: {
     title: 'Publications',
