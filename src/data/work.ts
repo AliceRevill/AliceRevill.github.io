@@ -2,7 +2,7 @@ import type { Highlight, Role } from '@terrazzo/portfolio'
 
 /** Shown under the Work page title. */
 export const FOCUS_AREAS =
-  'Neolithic enclosure monuments, archaeological databases, GIS, and computational archaeology with SQL, R and Python.'
+  'Neolithic enclosure monuments, archaeological databases, GIS, and computational archaeology with SQL, R, and Python.'
 
 /** Newest first. Roles at the same organisation are grouped on the Work page. */
 export const ROLES: Role[] = [
@@ -29,7 +29,7 @@ export const ROLES: Role[] = [
         title: 'Research',
         items: [
           'Collected data on over 600 enclosure sites, synthesising scholarly literature and excavation reports to show how the spatial and chronological distribution of this monument class changed through time.',
-          'Contributed to two academic papers.',
+          'Contributed to two academic papers as part of the COREX project.',
         ],
       },
       {
@@ -40,7 +40,7 @@ export const ROLES: Role[] = [
         ],
       },
     ],
-    skills: ['GIS', 'QGIS', 'SQL', 'R', 'Python', 'Git'],
+    skills: ['GIS', 'QGIS', 'SQL', 'R', 'Python', 'Git', 'LaTeX'],
   },
   {
     company: 'Newcastle University',
@@ -83,7 +83,7 @@ export const ROLES: Role[] = [
         ],
       },
     ],
-    skills: ['Excavation', 'Geophysics', 'Finds processing'],
+    skills: ['Excavation', 'Geophysics', 'Finds processing', 'Post-excavation'],
   },
   {
     company: 'Newcastle University',
@@ -95,7 +95,7 @@ export const ROLES: Role[] = [
       'Dissertation: Investigating the relationship between grave goods and gender within Iron Age chariot burials in East Yorkshire.',
     sections: [
       {
-        title: 'Highlights',
+        title: 'Modules',
         items: [
           'Studied modules spanning the Prehistoric, Roman and Medieval periods.',
           'Completed a desk-based assessment of the impact of a housing development on existing and potential heritage assets.',
@@ -109,8 +109,7 @@ export const ROLES: Role[] = [
     start: '2019-08',
     end: '2019-08',
     summary:
-      'Desk-based tasks including a heritage survey and a cultural heritage appraisal. Observed meetings and joined a site visit for a heritage building survey.',
-    collapsed: true,
+      'Completed desk-based tasks including a heritage survey and a cultural heritage appraisal. Observed meetings and joined a site visit for a heritage building survey.',
   },
 ]
 
@@ -119,22 +118,22 @@ export const HIGHLIGHTS: Highlight[] = [
     title: 'Mapping European enclosures',
     context: 'PhD · COREX Project',
     problem:
-      'Information on Neolithic enclosures is scattered across decades of literature and excavation reports in several languages, making continent-scale patterns hard to see.',
+      'Information on Neolithic enclosures is scattered across decades of literature and excavation reports in several languages, making continent-scale patterns less visible.',
     approach:
-      'Built a dataset of over 600 enclosure sites, entered it into the BIAD database, and analysed it with SQL, R, Python and QGIS.',
+      'Built a dataset of over 600 enclosure sites, entered it into the BIAD database using SQL, and analysed it with R, Python and QGIS.',
     result:
-      'New insights into the spatial and chronological distributions of this monument class, feeding into two co-authored papers.',
+      'New insights into the spatial and chronological distributions of this monument class and an up to date record stored within the BIAD database.',
     stack: ['SQL', 'R', 'Python', 'QGIS'],
   },
   {
     title: 'Enclosures in Ireland and North-West England',
     context: 'MA dissertation · Newcastle',
     problem:
-      'Neolithic enclosures in Ireland and North-West England had not been compared directly across their different types.',
+      'The relationship between Neolithic enclosures in Ireland and North-West England had not been compared directly across their different types to assess whether these were distinct or related.',
     approach:
-      'Gathered data on 113 sites across three enclosure types from the literature, grey literature, and Historic Environment Records.',
+      'Gathered data on 113 sites across three enclosure types from scholarly literature, grey literature, excavation reports, and Historic Environment Records.',
     result:
       'A Distinction-level dissertation and the foundation for my PhD research.',
-    stack: ['HER', 'ArcGIS', 'Literature synthesis'],
+    stack: ['HER', 'Literature synthesis'],
   },
 ]

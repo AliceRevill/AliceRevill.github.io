@@ -3,13 +3,12 @@ import { LINKS } from '../config.ts'
 
 export const INTRO = {
   greeting: "Hi, I'm Alice!",
-  /** Portrait shown next to the bio; replace public/me.jpg with your photo or drawing. */
   portrait: '/me.jpg',
   portraitAlt: 'Photo of Alice Revill',
   paragraphs: [
-    "I'm a PhD researcher in archaeology at UCL, funded by the European Research Council as part of the COREX project. My research looks at Neolithic enclosure monuments across Continental Europe: where they were built, when, and how that changed over time.",
-    "So far I've collected data on over 600 enclosure sites, bringing together scholarly literature and excavation reports, and analysed them with GIS, SQL, R and Python. I've contributed to two academic papers and presented at several conferences.",
-    'Before UCL I studied at Newcastle University, earning a First in BA Archaeology and a Distinction in MA Archaeology, with fieldwork at Birdoswald Roman Fort and Crowland. I am a CIfA student member, and I want to take these skills into a career in archaeology and heritage.',
+    "I'm a PhD researcher in archaeology at UCL, funded by the European Research Council as part of the COREX project. My research explores Neolithic enclosure monuments across Continental Europe investigating their spatial and chronological distributions and the evolution of different enclosure types.",
+    "So far I've collected data on over 600 enclosure sites, bringing together scholarly literature and excavation reports, and analysed them using R and Python. I have also imported my enclosure data into BIAD, an archaeological database built during the COREX project, developing my SQL skills. Additionally, I've contributed to two academic papers and presented at several conferences.",
+    'Before UCL I studied at Newcastle University, earning a First in BA Archaeology and a Distinction in MA Archaeology, with fieldwork at Birdoswald Roman Fort and at Crowland, a potential medieval hermitage. I am a CIfA student member, and I am looking to transfer these skills into a career in archaeology and heritage.',
   ],
 }
 
