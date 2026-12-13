@@ -67,12 +67,6 @@ export const STACK = [
   { name: 'LaTeX', useCases: ['Thesis', 'Reports', 'CV'] },
 ]
 
-export const TOOLS = {
-  title: 'Current rotation',
-  description: 'Apps I keep open for research, writing, and collaboration.',
-  tools: ['QGIS', 'Google Earth Pro', 'LaTeX', 'Slack'],
-}
-
 export const LIFE = {
   title: 'Outside research',
   interests: [

@@ -10,7 +10,6 @@ import {
   LifeTile,
   NowTile,
   StackTile,
-  ToolsTile,
   WorkTile,
   buildLog,
 } from '@terrazzo/portfolio'
@@ -26,7 +25,6 @@ import {
   NOW,
   SELECTED_WORK,
   STACK,
-  TOOLS,
 } from '../data/home.ts'
 import { ROLES } from '../data/work.ts'
 ---
@@ -48,7 +46,6 @@ import { ROLES } from '../data/work.ts'
         action="Browse publications"
       />
       <StackTile items={STACK} />
-      <ToolsTile {...TOOLS} />
       <LifeTile {...LIFE} />
       <WorkTile {...SELECTED_WORK} themes={[...SELECTED_WORK.themes]} />
       <BuildLogTile entries={buildLog([], ROLES)} title="Timeline" />
@@ -84,19 +81,15 @@ import { ROLES } from '../data/work.ts'
     }
     .home-bento :global([data-tile='experiments']) {
       order: 5;
-      grid-column: span 3;
+      grid-column: span 4;
     }
     .home-bento :global([data-tile='stack']) {
       order: 6;
-      grid-column: span 3;
+      grid-column: span 4;
     }
     .home-bento :global([data-tile='work']) {
       order: 7;
-      grid-column: span 3;
-    }
-    .home-bento :global([data-tile='tools']) {
-      order: 8;
-      grid-column: span 3;
+      grid-column: span 4;
     }
     .home-bento :global([data-tile='life']) {
       order: 10;
@@ -109,6 +102,14 @@ import { ROLES } from '../data/work.ts'
     .home-bento :global([data-tile='contact']) {
       order: 12;
       grid-column: span 4;
+    }
+    /* The contact card sits in a third-width slot here, not full width. */
+    .home-bento :global([data-tile='contact'] h2) {
+      font-size: 2rem;
+      line-height: 1.1;
+    }
+    .home-bento :global([data-tile='contact'] h2 + p) {
+      font-size: 1.125rem;
     }
   }
   @media (max-width: 639px) {
