@@ -6,42 +6,41 @@
 
 export const SITE = {
   /** Your name; used as the site title. */
-  title: 'Alex Morgan',
+  title: 'Alice Revill',
   description:
-    'Product engineer in Lisbon. Design systems, web apps, and small tools that ship.',
+    'PhD researcher in archaeology at UCL, studying Neolithic enclosure monuments across Continental Europe with GIS, SQL, R and Python.',
   /** Default author on posts and in feeds. */
-  author: 'Alex Morgan',
-  jobTitle: 'Product Engineer',
+  author: 'Alice Revill',
+  jobTitle: 'PhD Researcher in Archaeology',
   /** Letter in the header badge. */
   monogram: 'A',
   /** Letters on generated share images. */
-  ogMonogram: 'AM',
+  ogMonogram: 'AR',
   lang: 'en',
   /** "Source" link in the footer; empty string hides it. */
-  sourceUrl: 'https://github.com/trivedi-vatsal/astro-terrazzo',
+  sourceUrl: '',
 }
 
 export const LINKS = {
-  email: 'mailto:hello@example.com',
-  github: 'https://github.com',
-  linkedin: 'https://linkedin.com',
-  instagram: 'https://instagram.com',
-  dribbble: 'https://dribbble.com',
-  behance: 'https://behance.net',
-  devto: 'https://dev.to',
+  email: 'mailto:alice.revill.23@ucl.ac.uk',
+  github: 'https://github.com/AliceRevill',
+  linkedin: 'https://www.linkedin.com/in/alice-revill-b891b62ba',
+  orcid: 'https://orcid.org/0009-0001-1367-8078',
+  ucl: 'https://profiles.ucl.ac.uk/95260-alice-revill',
 }
 
 /** Shown in the footer and as `sameAs` in structured data. */
 export const SOCIALS = [
   { label: 'GitHub', href: LINKS.github },
   { label: 'LinkedIn', href: LINKS.linkedin },
-  { label: 'Instagram', href: LINKS.instagram },
+  { label: 'ORCID', href: LINKS.orcid },
+  { label: 'UCL Profile', href: LINKS.ucl },
 ]
 
 export const NAV = [
   { label: 'About', href: '/about/' },
   { label: 'Work', href: '/work/' },
-  { label: 'Experiments', href: '/experiments/' },
+  { label: 'Publications', href: '/publications/' },
   { label: 'Journal', href: '/blog/' },
 ]
 
@@ -49,19 +48,20 @@ export const PAGES = {
   about: {
     title: 'About',
     description:
-      'Product engineer in Lisbon. Bio, stack, and life outside code.',
+      'PhD researcher in archaeology at UCL. Background, skills, and life outside research.',
   },
   work: {
     title: 'Work',
     description:
-      'I build design systems and the web apps that use them, and lead projects from the first sketch to the production release.',
+      'Research, education, fieldwork, and the jobs that fitted around them.',
   },
-  experiments: {
-    title: 'Experiments',
-    description: 'Side projects, tools, and design studies.',
+  publications: {
+    title: 'Publications',
+    description:
+      'Papers I have contributed to as part of the ERC-funded COREX project.',
   },
   blog: {
     title: 'Journal',
-    description: 'Notes on design systems, the web, and building things.',
+    description: 'Notes on archaeology, data, and research.',
   },
 }

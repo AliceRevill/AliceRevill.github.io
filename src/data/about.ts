@@ -1,109 +1,83 @@
-import {
-  yearsOfExperience,
-  type Folder,
-  type Place,
-  type ShelfItem,
-} from '@terrazzo/portfolio'
+import type { Folder, Place, ShelfItem } from '@terrazzo/portfolio'
 import { LINKS } from '../config.ts'
-import { ROLES } from './work.ts'
 
 export const INTRO = {
-  greeting: "Hey, I'm Alex!",
+  greeting: "Hi, I'm Alice!",
   /** Portrait shown next to the bio; replace public/me.svg with your photo or drawing. */
   portrait: '/me.svg',
-  portraitAlt: 'Illustrated portrait of Alex Morgan',
+  portraitAlt: 'Illustrated portrait of Alice Revill',
   paragraphs: [
-    `I'm a product engineer with ${yearsOfExperience(ROLES)} years of building web apps, design systems, and internal tools. I like owning a problem the whole way: figure out what is worth building, design it, ship it, then check that it actually helped.`,
-    'Right now I lead the design system at Northwind Labs, where four product teams build on the same components, tokens, and docs. Before that I built client apps at Acme Studio and wrote my first production code at Initech.',
-    "Outside work I'm usually out with a camera, or tinkering with small open source tools.",
+    "I'm a PhD researcher in archaeology at UCL, funded by the European Research Council as part of the COREX project. My research looks at Neolithic enclosure monuments across Continental Europe: where they were built, when, and how that changed over time.",
+    "So far I've collected data on over 600 enclosure sites, bringing together scholarly literature and excavation reports, and analysed them with GIS, SQL, R and Python. I've contributed to two academic papers and presented at several conferences.",
+    'Before UCL I studied at Newcastle University, earning a First in BA Archaeology and a Distinction in MA Archaeology, with fieldwork at Birdoswald Roman Fort and Crowland. I am a CIfA student member, and I want to take these skills into a career in archaeology and heritage.',
   ],
 }
 
 export const FOLDERS: Folder[] = [
-  { id: '01', category: 'build', tools: ['typescript', 'react', 'node'] },
-  { id: '02', category: 'data', tools: ['postgres', 'sqlite', 'duckdb'] },
-  { id: '03', category: 'design', tools: ['figma', 'tokens', 'motion'] },
-  { id: '04', category: 'ship', tools: ['astro', 'docker', 'ci'] },
+  { id: '01', category: 'data', tools: ['sql', 'biad', 'data cleaning'] },
+  { id: '02', category: 'analysis', tools: ['r', 'python', 'jupyter'] },
+  { id: '03', category: 'spatial', tools: ['qgis', 'arcgis', 'dem'] },
+  { id: '04', category: 'field', tools: ['excavation', 'geophysics', 'finds'] },
 ]
 
 /** Map embeds come from openstreetmap.org → Share → HTML. */
 export const PLACES: Place[] = [
   {
     id: 'current',
-    code: 'PT',
+    code: 'LDN',
     label: 'Current',
-    note: 'Based in Lisbon, Portugal.',
-    coords: '38.7223° N, 9.1393° W',
+    note: 'PhD research at UCL, London.',
+    coords: '51.5246° N, 0.1340° W',
     embed:
-      'https://www.openstreetmap.org/export/embed.html?bbox=-9.1993%2C38.6923%2C-9.0793%2C38.7523&layer=mapnik&marker=38.7223%2C-9.1393',
-    link: 'https://www.openstreetmap.org/?mlat=38.7223&mlon=-9.1393#map=13/38.7223/-9.1393',
+      'https://www.openstreetmap.org/export/embed.html?bbox=-0.1640%2C51.5096%2C-0.1040%2C51.5396&layer=mapnik&marker=51.5246%2C-0.1340',
+    link: 'https://www.openstreetmap.org/?mlat=51.5246&mlon=-0.1340#map=14/51.5246/-0.1340',
   },
   {
     id: 'studied',
-    code: 'OP',
+    code: 'NCL',
     label: 'Studied',
-    note: 'Studied in Porto, Portugal.',
-    coords: '41.1579° N, 8.6291° W',
+    note: 'BA and MA at Newcastle University.',
+    coords: '54.9799° N, 1.6147° W',
     embed:
-      'https://www.openstreetmap.org/export/embed.html?bbox=-8.6691%2C41.1279%2C-8.5891%2C41.1879&layer=mapnik&marker=41.1579%2C-8.6291',
-    link: 'https://www.openstreetmap.org/?mlat=41.1579&mlon=-8.6291#map=13/41.1579/-8.6291',
+      'https://www.openstreetmap.org/export/embed.html?bbox=-1.6447%2C54.9649%2C-1.5847%2C54.9949&layer=mapnik&marker=54.9799%2C-1.6147',
+    link: 'https://www.openstreetmap.org/?mlat=54.9799&mlon=-1.6147#map=14/54.9799/-1.6147',
   },
 ]
 
 export const SHELF: ShelfItem[] = [
   {
-    title: 'Open Source',
-    author: 'GitHub',
+    title: 'Publications',
+    author: 'This site',
     category: 'build',
+    href: '/publications/',
+  },
+  {
+    title: 'ORCID',
+    author: 'Research record',
+    category: 'build',
+    href: LINKS.orcid,
+    external: true,
+  },
+  {
+    title: 'Academic Profile',
+    author: 'UCL',
+    category: 'build',
+    href: LINKS.ucl,
+    external: true,
+  },
+  {
+    title: 'Code',
+    author: 'GitHub',
+    category: 'craft',
     href: LINKS.github,
     external: true,
   },
   {
-    title: 'UI Experiments',
-    author: 'Dribbble',
-    category: 'craft',
-    href: LINKS.dribbble,
-    external: true,
-  },
-  {
-    title: 'Design Work',
-    author: 'Behance',
-    category: 'craft',
-    href: LINKS.behance,
-    external: true,
-  },
-  {
-    title: 'Writing',
-    author: 'DEV',
-    category: 'build',
-    href: LINKS.devto,
-    external: true,
-  },
-  {
-    title: 'Photography',
-    author: 'Instagram',
+    title: 'Career',
+    author: 'LinkedIn',
     category: 'life',
-    href: LINKS.instagram,
+    href: LINKS.linkedin,
     external: true,
   },
-  {
-    title: 'Travel',
-    author: 'Instagram',
-    category: 'life',
-    href: LINKS.instagram,
-    external: true,
-  },
-  { title: 'Journal', author: 'This site', category: 'build', href: '/blog/' },
+  { title: 'Journal', author: 'This site', category: 'craft', href: '/blog/' },
 ]
-
-export const PHOTOS = {
-  title: 'Recent photos',
-  link: { label: 'Instagram', href: LINKS.instagram },
-  categories: [
-    { label: 'All', href: LINKS.instagram },
-    { label: 'Streets', href: LINKS.instagram },
-    { label: 'Travel', href: LINKS.instagram },
-    { label: 'Design', href: LINKS.dribbble },
-  ],
-  text: 'Travel photos and visual notes live on Instagram: coastlines, streets, and whatever else was worth stopping for.',
-}

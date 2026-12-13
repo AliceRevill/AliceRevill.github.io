@@ -1,0 +1,93 @@
+---
+import PageLayout from '../layouts/PageLayout.astro'
+import { LINKS, PAGES } from '../config.ts'
+import { PUBLICATIONS } from '../data/publications.ts'
+---
+
+<PageLayout
+  title={PAGES.publications.title}
+  description={PAGES.publications.description}
+>
+  <Fragment slot="header">
+    <h1 class="scroll-m-20 border-b pb-2 text-3xl font-semibold tracking-tight first:mt-0">
+      {PAGES.publications.title}
+    </h1>
+    <p class="text-muted-foreground mt-3 max-w-2xl text-base">
+      {PAGES.publications.description} A full list is on my
+      <a
+        href={LINKS.orcid}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-foreground underline-offset-4 hover:underline">ORCID</a
+      >
+      and
+      <a
+        href={LINKS.ucl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-foreground underline-offset-4 hover:underline"
+        >UCL profile</a
+      >.
+    </p>
+  </Fragment>
+
+  <ol class="grid max-w-4xl gap-5">
+    {PUBLICATIONS.map((pub, i) => (
+      <li class="bento-tile group relative overflow-hidden p-6 sm:p-8">
+        <span
+          class="bento-wake bento-wake-mark text-primary pointer-events-none absolute -right-1 -bottom-6 font-mono text-8xl font-semibold"
+          aria-hidden="true"
+        >
+          {String(PUBLICATIONS.length - i).padStart(2, '0')}
+        </span>
+        <div class="relative flex flex-wrap items-center gap-3">
+          <span class="text-primary font-mono text-sm">{pub.year}</span>
+          <span class="bento-label">{pub.status}</span>
+        </div>
+        <h2 class="relative mt-4 max-w-3xl text-xl leading-snug font-semibold tracking-tight sm:text-2xl">
+          {pub.href ? (
+            <a
+              href={pub.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hover:text-primary transition-colors"
+            >
+              {pub.title}
+            </a>
+          ) : (
+            pub.title
+          )}
+        </h2>
+        <p class="text-muted-foreground relative mt-3 text-sm sm:text-base">
+          {pub.authors}
+          {pub.venue && (
+            <>
+              {' · '}
+              <em>{pub.venue}</em>
+            </>
+          )}
+          {pub.details && ` · ${pub.details}`}
+        </p>
+        {pub.keywords && (
+          <ul class="relative mt-5 flex flex-wrap gap-2">
+            {pub.keywords.map((keyword) => (
+              <li class="border-border/70 text-muted-foreground rounded-full border px-2.5 py-0.5 font-mono text-[0.65rem]">
+                {keyword}
+              </li>
+            ))}
+          </ul>
+        )}
+        {pub.doi && (
+          <a
+            href={pub.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bento-arrow text-foreground relative mt-6 inline-flex"
+          >
+            doi:{pub.doi}
+          </a>
+        )}
+      </li>
+    ))}
+  </ol>
+</PageLayout>

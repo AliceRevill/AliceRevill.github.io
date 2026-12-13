@@ -1,56 +1,55 @@
-import { yearsOfExperience, type IconLink } from '@terrazzo/portfolio'
+import type { IconLink } from '@terrazzo/portfolio'
 import { LINKS, SITE } from '../config.ts'
-import { ROLES } from './work.ts'
 
 export const IDENTITY = {
-  eyebrow: 'Engineer in Lisbon',
+  eyebrow: 'Archaeologist · PhD Researcher',
   name: SITE.title,
   statement:
-    'I build calm, fast web products: design systems, data-heavy dashboards, and the small tools that keep teams shipping.',
-  primary: { label: 'See the work', href: '/work/' },
+    'I study Neolithic enclosure monuments across Continental Europe, combining scholarly literature and excavation reports with GIS, SQL, R and Python.',
+  primary: { label: 'See my work', href: '/work/' },
   secondary: { label: 'About me', href: '/about/' },
-  location: { label: 'Based in Lisbon, Portugal', href: '/about/#place' },
+  location: { label: 'Researching at UCL, London', href: '/about/#place' },
   meta: [
-    { label: 'Experience', value: `${yearsOfExperience(ROLES)} years` },
-    { label: 'Focus', value: 'Web / Design systems' },
-    { label: 'Based', value: 'Lisbon, PT' },
+    { label: 'Research', value: 'Neolithic enclosures' },
+    { label: 'Project', value: 'ERC COREX' },
+    { label: 'Based', value: 'UCL, London' },
   ],
 }
 
 export const NOW = {
-  role: 'Senior Product Engineer · Northwind Labs',
+  role: 'PhD Researcher · UCL, COREX Project',
   building:
-    'A design system and component library shared by four product teams.',
-  exploring: ['Design tokens', 'Edge rendering', 'Local-first apps'],
-  updated: 'October 2026',
+    'A dataset of over 600 Neolithic enclosure sites across Continental Europe, and the thesis that goes with it.',
+  exploring: ['Spatial analysis', 'Radiocarbon dating', 'Archaeological data'],
+  updated: 'December 2026',
 }
 
 export const FEATURED = {
-  name: 'Lumen',
+  name: 'The BIAD Standards',
   description:
-    'A small habit tracker that works offline and syncs when you are back online. No account, no tracking.',
-  tags: ['Local-first', 'PWA', 'IndexedDB', 'Open source'],
-  caption: 'Side project, open source',
-  href: 'https://example.com',
+    'Recommendations for archaeological data publication, and insights from the Big Interdisciplinary Archaeological Database.',
+  tags: ['Open Archaeology', 'FAIR data', 'Big data', '2024'],
+  caption: 'Co-authored paper, open access',
+  href: 'https://doi.org/10.1515/opar-2024-0015',
   external: true,
 }
 
 export const BUILDING = {
-  status: 'Exploring',
-  title: 'Design system experiments',
+  status: 'In progress',
+  title: 'PhD: Neolithic enclosures',
   summary:
-    'Tokens, components, and docs that stay in sync with the code they describe.',
-  tags: ['Tokens', 'Components', 'Docs', 'Accessibility'],
-  href: '/experiments/',
+    'The spatial and chronological distribution of enclosure monuments across Continental Europe. Submission expected September 2027.',
+  tags: ['GIS', 'SQL', 'R', 'Python'],
+  href: '/work/',
 }
 
 export const SELECTED_WORK = {
   title: 'Selected work',
   themes: [
-    { label: 'Design Systems', icon: 'layers' },
-    { label: 'Web Apps', icon: 'network' },
-    { label: 'Dashboards', icon: 'chart' },
-    { label: 'Developer Tools', icon: 'terminal' },
+    { label: 'Neolithic Enclosures', icon: 'layers' },
+    { label: 'Archaeological Data', icon: 'network' },
+    { label: 'Spatial Analysis', icon: 'chart' },
+    { label: 'Computational Archaeology', icon: 'terminal' },
   ] as const,
   href: '/work/',
   action: 'View work',
@@ -58,41 +57,36 @@ export const SELECTED_WORK = {
 
 /** Names match brand icons in packages/ui/brands.ts; others get a monogram. */
 export const STACK = [
-  { name: 'TypeScript', useCases: ['Product apps', 'Typed APIs', 'Tooling'] },
-  { name: 'React', useCases: ['Interfaces', 'Design systems'] },
-  { name: 'Node.js', useCases: ['APIs', 'Build scripts', 'Automation'] },
-  { name: 'Python', useCases: ['Data work', 'Scripts'] },
-  { name: 'PostgreSQL', useCases: ['Product data', 'Analytics'] },
-  { name: 'Docker', useCases: ['Local dev', 'Deploys'] },
-  { name: 'Figma', useCases: ['Design', 'Prototypes', 'Handoff'] },
-  { name: 'Astro', useCases: ['Content sites', 'Docs', 'This site'] },
+  { name: 'QGIS', useCases: ['Georeferenced plans', 'Spatial analysis'] },
+  { name: 'ArcGIS', useCases: ['GIS', 'Mapping'] },
+  { name: 'SQL', useCases: ['BIAD database', 'Queries', 'Data cleaning'] },
+  { name: 'R', useCases: ['Multivariate analysis', 'Maps & graphs'] },
+  { name: 'Python', useCases: ['Hillshade terrain maps', 'Data analysis'] },
+  { name: 'Git', useCases: ['Version control', 'Collaboration'] },
+  { name: 'Jupyter', useCases: ['Notebooks', 'Exploratory analysis'] },
+  { name: 'LaTeX', useCases: ['Thesis', 'Reports', 'CV'] },
 ]
 
 export const TOOLS = {
   title: 'Current rotation',
-  description: 'Apps I keep open for design, planning, and writing.',
-  tools: ['Figma', 'Linear', 'Notion', 'Raycast'],
+  description: 'Apps I keep open for research, writing, and collaboration.',
+  tools: ['QGIS', 'Google Earth Pro', 'LaTeX', 'Slack'],
 }
 
 export const LIFE = {
-  title: 'Life outside code',
+  title: 'Outside research',
   interests: [
-    {
-      label: 'Photography',
-      href: LINKS.instagram,
-      external: true,
-      icon: 'camera',
-    },
-    { label: 'Travel', href: LINKS.instagram, external: true, icon: 'compass' },
-    { label: 'Design', href: LINKS.dribbble, external: true, icon: 'triangle' },
-    { label: 'Open Source', href: LINKS.github, external: true, icon: 'spark' },
+    { label: 'Fieldwork', href: '/work/', icon: 'compass' },
+    { label: 'Golf', href: '/about/', icon: 'spark' },
+    { label: 'Code', href: LINKS.github, external: true, icon: 'terminal' },
+    { label: 'Research', href: LINKS.orcid, external: true, icon: 'layers' },
   ] satisfies IconLink[],
-  caption: 'Photography and long walks when I am away from the keyboard.',
+  caption: 'Former junior golf captain, and happiest out in the field.',
 }
 
 export const CONTACT = {
   href: LINKS.email,
-  heading: 'Have an interesting problem?',
-  subheading: "Let's build something.",
+  heading: 'Working in archaeology or heritage?',
+  subheading: "Let's talk.",
   action: 'Get in touch',
 }

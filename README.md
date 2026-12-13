@@ -56,7 +56,7 @@ All the sample content belongs to a made-up person, Alex Morgan. Replace it in t
 | Home page tiles                      | `src/data/home.ts`             |
 | About page, map and shelf            | `src/data/about.ts`            |
 | Work history and highlights          | `src/data/work.ts`             |
-| Side projects                        | `src/data/experiments.ts`      |
+| Publications                         | `src/data/publications.ts`     |
 | Blog posts                           | `src/content/blog/`            |
 | Portrait                             | `public/me.svg`                |
 | Favicons                             | `public/`                      |

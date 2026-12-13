@@ -25,7 +25,7 @@ import {
 } from '@terrazzo/portfolio'
 import BaseLayout from '../layouts/BaseLayout.astro'
 import { PAGES, SITE } from '../config.ts'
-import { EXPERIMENTS } from '../data/experiments.ts'
+import { PUBLICATIONS } from '../data/publications.ts'
 import {
   BUILDING,
   CONTACT,
@@ -52,7 +52,15 @@ const latest = getFeaturedJournal(posts)
       <NowTile {...NOW} />
       <FeaturedTile {...FEATURED} />
       <BuildingTile {...BUILDING} />
-      <ExperimentsTile items={EXPERIMENTS} href={withBase('/experiments/')} />
+      <ExperimentsTile
+        items={PUBLICATIONS.map((pub) => ({
+          title: pub.title.split(':')[0],
+          kind: `${pub.year} · ${pub.status}`,
+        }))}
+        href={withBase('/publications/')}
+        title={PAGES.publications.title}
+        action="Browse publications"
+      />
       <StackTile items={STACK} />
       <ToolsTile {...TOOLS} />
       {latest ? (
