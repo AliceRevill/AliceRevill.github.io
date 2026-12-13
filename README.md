@@ -58,7 +58,7 @@ All the sample content belongs to a made-up person, Alex Morgan. Replace it in t
 | Work history and highlights          | `src/data/work.ts`             |
 | Publications                         | `src/data/publications.ts`     |
 | Blog posts                           | `src/content/blog/`            |
-| Portrait                             | `public/me.png`                |
+| Portrait                             | `public/me.jpg`                |
 | Favicons                             | `public/`                      |
 | Colors, fonts and radius             | `packages/ui/styles.css`       |
 

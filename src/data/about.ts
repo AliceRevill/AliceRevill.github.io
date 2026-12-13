@@ -3,9 +3,9 @@ import { LINKS } from '../config.ts'
 
 export const INTRO = {
   greeting: "Hi, I'm Alice!",
-  /** Portrait shown next to the bio; replace public/me.png with your photo or drawing. */
-  portrait: '/me.png',
-  portraitAlt: 'Illustrated portrait of Alice Revill',
+  /** Portrait shown next to the bio; replace public/me.jpg with your photo or drawing. */
+  portrait: '/me.jpg',
+  portraitAlt: 'Photo of Alice Revill',
   paragraphs: [
     "I'm a PhD researcher in archaeology at UCL, funded by the European Research Council as part of the COREX project. My research looks at Neolithic enclosure monuments across Continental Europe: where they were built, when, and how that changed over time.",
     "So far I've collected data on over 600 enclosure sites, bringing together scholarly literature and excavation reports, and analysed them with GIS, SQL, R and Python. I've contributed to two academic papers and presented at several conferences.",

@@ -14,15 +14,15 @@ import { FOLDERS, INTRO, PLACES, SHELF } from '../data/about.ts'
     >
       <div class="grid items-start gap-12 md:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] md:gap-16 lg:gap-24">
         <div class="mx-auto w-full max-w-[420px] md:sticky md:top-24 md:mx-0 md:max-w-none">
-          <figure class="portrait-frame">
+          <figure class="portrait-frame portrait-photo">
             <img
               src={withBase(INTRO.portrait)}
               alt={INTRO.portraitAlt}
-              width={560}
-              height={650}
+              width={307}
+              height={387}
               loading="eager"
               decoding="async"
-              class="portrait-ink anim-float w-full"
+              class="block aspect-[307/387] h-auto w-full object-cover object-top"
             />
           </figure>
         </div>
@@ -70,3 +70,10 @@ import { FOLDERS, INTRO, PLACES, SHELF } from '../data/about.ts'
     </section>
   </main>
 </BaseLayout>
+
+<style>
+  /* The photo fills the frame edge to edge, with no inner padding. */
+  .portrait-photo {
+    padding: 0;
+  }
+</style>
