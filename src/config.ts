@@ -52,7 +52,7 @@ export const PAGES = {
   work: {
     title: 'Work',
     description:
-      'Research, education, fieldwork, and the jobs that fitted around them.',
+      'Research, education, fieldwork, and experience.',
   },
   publications: {
     title: 'Publications',
