@@ -79,5 +79,4 @@ export const SHELF: ShelfItem[] = [
     href: LINKS.linkedin,
     external: true,
   },
-  { title: 'Journal', author: 'This site', category: 'craft', href: '/blog/' },
 ]

@@ -1,7 +1,7 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro'
 import { LINKS, PAGES } from '../config.ts'
-import { PUBLICATIONS } from '../data/publications.ts'
+import { ME, PUBLICATIONS } from '../data/publications.ts'
 ---
 
 <PageLayout
@@ -62,8 +62,16 @@ import { PUBLICATIONS } from '../data/publications.ts'
             pub.title
           )}
         </h2>
-        <p class="text-muted-foreground relative mt-3 text-sm sm:text-base">
-          {pub.authors}
+        <p class="text-muted-foreground relative mt-3 text-sm leading-relaxed sm:text-base">
+          {pub.authors.map((author) => (
+            <span
+              class:list={[
+                'pub-author',
+                author === ME && 'text-foreground font-semibold',
+              ]}
+              set:text={author}
+            />
+          ))}
           {pub.venue && (
             <>
               {' · '}
@@ -95,3 +103,15 @@ import { PUBLICATIONS } from '../data/publications.ts'
     ))}
   </ol>
 </PageLayout>
+
+<style>
+  /* Commas between authors, "and" before the last; CSS keeps stray spaces out. */
+  .pub-author + .pub-author::before {
+    content: ', ';
+    color: hsl(var(--muted-foreground));
+    font-weight: 400;
+  }
+  .pub-author + .pub-author:last-child::before {
+    content: ' and ';
+  }
+</style>

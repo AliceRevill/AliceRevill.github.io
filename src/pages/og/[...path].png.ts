@@ -1,11 +1,9 @@
 /** Share images for every page, rendered at build time: /og/{path}.png */
 import type { APIRoute, GetStaticPaths } from 'astro'
-import { getCollection } from 'astro:content'
-import { getAllTags, isListedPost, toBlogPostSummary } from '@terrazzo/blog'
 import { renderOgPng, type OgImage } from '@terrazzo/seo'
 import { PAGES, SITE } from '../../config.ts'
 
-export const getStaticPaths = (async () => {
+export const getStaticPaths = (() => {
   const page = (path: string, title: string, description: string): OgImage => ({
     path,
     title,
@@ -21,23 +19,6 @@ export const getStaticPaths = (async () => {
     page('404', 'Page not found', 'This page does not exist.'),
   ]
 
-  const posts = await getCollection('blog', isListedPost)
-  for (const post of posts) {
-    images.push({
-      path: `blog/${post.id}`,
-      title: post.data.title,
-      description: post.data.description,
-      eyebrow: post.data.series?.title ?? PAGES.blog.title,
-    })
-  }
-  for (const { tag, slug } of getAllTags(posts.map(toBlogPostSummary))) {
-    images.push({
-      path: `blog/tags/${slug}`,
-      title: tag,
-      description: `Posts about ${tag}`,
-      eyebrow: 'Topic',
-    })
-  }
   return images.map((image) => ({
     params: { path: image.path },
     props: { image },

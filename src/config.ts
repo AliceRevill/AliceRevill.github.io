@@ -1,6 +1,6 @@
 /**
  * Site-wide settings: who you are, where to find you, and page copy.
- * Page content lives in src/data/ and blog posts in src/content/blog/.
+ * Page content lives in src/data/.
  * Set your domain as `site` in astro.config.ts.
  */
 
@@ -41,7 +41,6 @@ export const NAV = [
   { label: 'About', href: '/about/' },
   { label: 'Work', href: '/work/' },
   { label: 'Publications', href: '/publications/' },
-  { label: 'Journal', href: '/blog/' },
 ]
 
 export const PAGES = {
@@ -59,9 +58,5 @@ export const PAGES = {
     title: 'Publications',
     description:
       'Papers I have contributed to as part of the ERC-funded COREX project.',
-  },
-  blog: {
-    title: 'Journal',
-    description: 'Notes on archaeology, data, and research.',
   },
 }
